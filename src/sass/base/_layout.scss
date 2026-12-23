@@ -1,0 +1,13 @@
+// Global container and section layout rules belong here.
+
+.force-full-width {
+    margin-inline: calc(50% - 50vw);
+    max-width: 100vw;
+    width: 100vw;
+}
+
+.force-full-width-center {
+    margin-inline: auto;
+    max-width: 100vw;
+    width: 100vw;
+}

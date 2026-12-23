@@ -1,0 +1,37 @@
+/*
+Theme Name: Big Windows
+Description: Wordpress Theme for a Ukrainian window manufacturer.
+Version: 2.0.0
+Requires at least: 7.0
+Requires PHP: 8.4
+Text Domain: bigwindows
+*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+}
+
+a {
+  color: inherit;
+}
+
+.force-full-width {
+  margin-inline: calc(50% - 50vw);
+  max-width: 100vw;
+  width: 100vw;
+}
+
+.force-full-width-center {
+  margin-inline: auto;
+  max-width: 100vw;
+  width: 100vw;
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,108 @@
+# ==========================================
+# Dependencies & Package Managers
+# ==========================================
+node_modules/
+vendor/
+composer.phar
+.pnp
+.pnp.js
+
+# ==========================================
+# Build & Compiled Assets
+# ==========================================
+build/
+dist/
+*.min.js
+*.min.css
+*.js.map
+*.css.map
+.sass-cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# ==========================================
+# Archives & Backups (Ігнорування архівів і дампів)
+# ==========================================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.gz
+*.bak
+*.sql
+*.sql.gz
+*.dump
+
+# ==========================================
+# Environment & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+.env.php
+.env.*.php
+
+# ==========================================
+# AI Agents & Coding Assistants
+# ==========================================
+# Cursor / Windsurf / Claude / Copilot / Aider / Cline
+.cursor/
+.cursorignore
+.cursorindexingignore
+.windsurf/
+.windsurfrules
+.claude/
+CLAUDE.md
+.aider*
+.cline/
+.continue/
+.github/copilot-instructions.md
+.ai/
+.llm/
+*.prompt.md
+AGENTS.md
+
+# ==========================================
+# IDEs & Editors
+# ==========================================
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# ==========================================
+# OS & System Files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ==========================================
+# Logs, Caches & Temp Files
+# ==========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.cache/
+.phpunit.result.cache
+.phpcs.cache
+*.diff
+*.err
+*.orig
+*.rej
+filebase/
+test/

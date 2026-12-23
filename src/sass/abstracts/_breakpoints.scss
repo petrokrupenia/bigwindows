@@ -1,0 +1,13 @@
+// Shared responsive breakpoints and media-query mixins belong here.
+
+// Офіційна шкала брейкпоінтів ядра WordPress (@wordpress/base-styles)
+$wp-breakpoints: (
+        'zoomed-in': 280px, // Мінімальна ширина під час масштабування інтерфейсу
+        'mobile': 480px, // Нативні адаптивні стилі та приховування блоків (область перегляду мобільного пристрою)
+        'small': 600px, // Фронтенд: кнопка меню core/navigation, сітки галерей
+        'medium': 782px, // Фронтенд: core/columns (стовпці в ряд на мобільних пристроях), висота #wpadminbar
+        'large': 960px, // Адмінка: згортання бічної панелі wp-admin
+        'xlarge': 1080px,
+        'wide': 1280px,
+        'huge': 1440px,
+);

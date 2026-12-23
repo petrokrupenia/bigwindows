@@ -1,0 +1,38 @@
+{
+  "name": "bigwindows",
+  "version": "1.0.0",
+  "description": "Wordpress Theme for a Ukrainian window manufacturer",
+  "homepage": "https://github.com/petrokrupenia/bigwindows#readme",
+  "bugs": {
+    "url": "https://github.com/petrokrupenia/bigwindows/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/petrokrupenia/bigwindows.git"
+  },
+  "license": "MIT",
+  "author": "Petro Krupenia",
+  "type": "module",
+  "scripts": {
+    "sass:style": "sass src/sass/style.scss style.css --style=expanded --source-map",
+    "sass:style:min": "sass src/sass/style.scss style.min.css --style=compressed --no-source-map",
+    "sass:editor": "sass src/sass/editor.scss assets/css/editor-style.css --style=expanded --no-source-map",
+    "sass:blocks": "sass src/sass/core-blocks:assets/css/blocks --style=compressed --no-source-map",
+    "build:css": "npm run sass:style && npm run sass:style:min && npm run sass:editor && npm run sass:blocks",
+    "build:blocks": "wp-scripts build --webpack-src-dir=src/blocks --output-path=build/blocks --blocks-manifest",
+    "build": "npm run build:css && npm run build:blocks",
+    "watch:css": "sass --watch src/sass/style.scss:style.css src/sass/editor.scss:assets/css/editor-style.css src/sass/core-blocks:assets/css/blocks",
+    "start:blocks": "wp-scripts start --webpack-src-dir=src/blocks --output-path=build/blocks --blocks-manifest",
+    "start": "concurrently \"npm:watch:css\" \"npm:start:blocks\""
+  },
+  "devDependencies": {
+    "@wordpress/block-editor": "^20.3.1",
+    "@wordpress/blocks": "^17.4.1",
+    "@wordpress/components": "^45.2.1",
+    "@wordpress/element": "^10.4.1",
+    "@wordpress/i18n": "^7.4.1",
+    "@wordpress/scripts": "^30.0.0",
+    "sass": "^1.80.0",
+    "concurrently": "^9.0.0"
+  }
+}

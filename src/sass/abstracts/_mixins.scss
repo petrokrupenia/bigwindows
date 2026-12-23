@@ -1,0 +1,46 @@
+// Shared typography, focus, and list-reset mixins belong here.
+
+@use 'sass:map';
+@use 'sass:math';
+@use 'breakpoints';
+
+// Mobile-first: @media (min-width: ...)
+@mixin up($name) {
+    $min: map.get(breakpoints.$wp-breakpoints, $name);
+
+    @if $min {
+        @media (min-width: $min) {
+            @content;
+        }
+    } @else {
+        @error "Брейкпоінт `#{$name}` не знайдено в $wp-breakpoints.";
+    }
+}
+
+// Desktop-first: @media (max-width: ... - 0.02px)
+// Віднімаємо 0.02px, щоб уникнути перетину за дробових масштабів екрана
+@mixin down($name) {
+    $max: map.get(breakpoints.$wp-breakpoints, $name);
+
+    @if $max {
+        @media (max-width: #{$max - 0.02px}) {
+            @content;
+        }
+    } @else {
+        @error "Брейкпоінт `#{$name}` не знайдено в $wp-breakpoints.";
+    }
+}
+
+// Діапазон між двома брейкпоінтами: @media (min-width: ...) and (max-width: ...)
+@mixin between($lower, $upper) {
+    $min: map.get(breakpoints.$wp-breakpoints, $lower);
+    $max: map.get(breakpoints.$wp-breakpoints, $upper);
+
+    @if $min and $max {
+        @media (min-width: $min) and (max-width: #{$max - 0.02px}) {
+            @content;
+        }
+    } @else {
+        @error "Один з брейкпоінтів (`#{$lower}` або `#{$upper}`) не знайдено в $wp-breakpoints.";
+    }
+}
